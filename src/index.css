@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Hide browser default password reveal icon */
+
+/* Chrome, Edge, Safari */
+input[type="password"]::-webkit-textfield-decoration-container {
+    display: none;
+}
+
+/* Microsoft Edge (old) */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+    display: none;
+}
